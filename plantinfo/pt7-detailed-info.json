@@ -1,0 +1,73 @@
+{
+  "id": "pt7",
+  "name": "Arrow Head Lettuce",
+  "timeToGermination": {
+    "min": 2,
+    "typ": 4,
+    "max": 7
+  },
+  "timeToHarvest": {
+    "min": 30,
+    "typ": 35,
+    "max": 40
+  },
+  "needsPollination": false,
+  "requiresPruning": false,
+  "growthByTime": [
+    [4, 0.5],
+    [7, 2],
+    [10, 4],
+    [14, 6],
+    [18, 8],
+    [21, 12],
+    [24, 15],
+    [28, 20],
+    [32, 24],
+    [35, 27],
+    [40, 30]
+  ],
+  "growthStages": {
+    "stageGermination": {
+      "typ": {
+        "days": 4,
+        "height": 0.5
+      }
+    },
+    "stageSeedling": {
+      "typ": {
+        "days": 10,
+        "height": 4
+      }
+    },
+    "stageRhizomeDevelopment": {
+      "typ": {
+        "days": 17,
+        "height": 6
+      }
+    },
+    "stageNurseryExit": {
+      "typ": {
+        "days": 19,
+        "height": 8
+      }
+    },
+    "stageTransplantReady": {
+      "typ": {
+        "days": 17,
+        "height": 10
+      }
+    },
+    "stageRapidGrowth": {
+      "typ": {
+        "days": 24,
+        "height": 15
+      }
+    },
+    "stageHarvestReady": {
+      "typ": {
+        "days": 35,
+        "height": 27
+      }
+    }
+  }
+}

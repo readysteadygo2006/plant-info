@@ -1,0 +1,169 @@
+# Cos Lettuce (Romaine) - Image Sources
+
+## Growth Stage Images
+
+### 01-infographic-all-stages.jpg
+URL: http://botanicvista.com/wp-content/uploads/2024/07/romain-lettuce-infoo_11zon.jpg
+Source: Botanic Vista
+Page: https://botanicvista.com/romaine-lettuce-growing-stages/
+Description: Infographic displaying all six romaine growth phases
+License: Website content (educational use)
+Stage: All stages overview
+Dimensions: 600x1000px
+Growing System: General
+Download Command: wget -O 01-infographic-all-stages.jpg "http://botanicvista.com/wp-content/uploads/2024/07/romain-lettuce-infoo_11zon.jpg"
+
+### 02-germination-stage.jpg
+URL: http://botanicvista.com/wp-content/uploads/2024/07/germination-stage_11zon-4-1.jpg
+Source: Botanic Vista
+Page: https://botanicvista.com/romaine-lettuce-growing-stages/
+Description: Romaine Lettuce - Germination stage showing seed sprouting and cotyledon development
+License: Website content (educational use)
+Stage: Germination
+Days from Seed: 2-7 days
+Dimensions: 712x430px
+Growing System: Soil
+Download Command: wget -O 02-germination-stage.jpg "http://botanicvista.com/wp-content/uploads/2024/07/germination-stage_11zon-4-1.jpg"
+
+### 03-seedling-stage.jpg
+URL: http://botanicvista.com/wp-content/uploads/2024/07/seedling-stage_11zon-1-1.jpg
+Source: Botanic Vista
+Page: https://botanicvista.com/romaine-lettuce-growing-stages/
+Description: Seedling Stage depicting tiny seedlings with initial leaf formation
+License: Website content (educational use)
+Stage: Seedling
+Days from Seed: 7-14 days
+Height: 3-5cm
+Dimensions: 712x430px
+Growing System: Soil
+Download Command: wget -O 03-seedling-stage.jpg "http://botanicvista.com/wp-content/uploads/2024/07/seedling-stage_11zon-1-1.jpg"
+
+### 04-vegetative-stage.jpg
+URL: http://botanicvista.com/wp-content/uploads/2024/07/vegetative_11zon.jpg
+Source: Botanic Vista
+Page: https://botanicvista.com/romaine-lettuce-growing-stages/
+Description: Vegetative Stage showing compact rosette formation
+License: Website content (educational use)
+Stage: Vegetative/Rosette
+Days from Seed: 14-21 days
+Height: 8-12cm
+Dimensions: 712x430px
+Visual Identifier: Rosette of leaves, upright growth beginning
+Growing System: Soil
+Download Command: wget -O 04-vegetative-stage.jpg "http://botanicvista.com/wp-content/uploads/2024/07/vegetative_11zon.jpg"
+
+### 05-heading-stage.jpg
+URL: http://botanicvista.com/wp-content/uploads/2024/07/Heading-Stage-2_11zon.jpg
+Source: Botanic Vista
+Page: https://botanicvista.com/romaine-lettuce-growing-stages/
+Description: Heading Stage illustrating outer leaves protecting firm center
+License: Website content (educational use)
+Stage: Head formation
+Days from Seed: 21-35 days
+Height: 15-20cm
+Dimensions: 712x430px
+Visual Identifier: Upright elongated head forming
+Growing System: Soil
+Download Command: wget -O 05-heading-stage.jpg "http://botanicvista.com/wp-content/uploads/2024/07/Heading-Stage-2_11zon.jpg"
+
+### 06-harvesting-stage.jpg
+URL: http://botanicvista.com/wp-content/uploads/2024/07/harvesting-stage_11zon-2.jpg
+Source: Botanic Vista
+Page: https://botanicvista.com/romaine-lettuce-growing-stages/
+Description: Harvesting Stage displaying mature, harvestable lettuce head
+License: Website content (educational use)
+Stage: Harvest ready
+Days from Seed: 30-40 days (hydroponic), 60-85 days (soil)
+Height: 20-30cm
+Dimensions: 712x430px
+Visual Identifier: Tall upright head, crisp leaves
+Growing System: Soil
+Download Command: wget -O 06-harvesting-stage.jpg "http://botanicvista.com/wp-content/uploads/2024/07/harvesting-stage_11zon-2.jpg"
+
+### 07-feature-image.jpg
+URL: https://botanicvista.com/wp-content/uploads/2024/07/feature-img-22_11zon-1200x900.jpg
+Source: Botanic Vista
+Page: https://botanicvista.com/romaine-lettuce-growing-stages/
+Description: Primary article header showing romaine lettuce growing stages overview
+License: Website content (educational use)
+Stage: Overview/Header
+Dimensions: 1200x900px
+Growing System: Soil
+Download Command: wget -O 07-feature-image.jpg "https://botanicvista.com/wp-content/uploads/2024/07/feature-img-22_11zon-1200x900.jpg"
+
+## Additional Resources
+
+### iStock Lettuce Growing
+URL: https://www.istockphoto.com/photos/lettuce-growing
+Description: 85,500+ lettuce growing stock photos
+License: Mix of free/paid, royalty-free
+Note: Filter for romaine/cos lettuce
+
+### Unsplash
+Search: "romaine lettuce", "cos lettuce growing", "lettuce seedling"
+License: Free to use (Unsplash license)
+
+### Pixabay
+Search: "romaine lettuce plant", "cos lettuce"
+License: Free for commercial use
+
+### Wikimedia Commons
+URL: https://commons.wikimedia.org/wiki/Category:Lactuca_sativa
+License: Public domain and CC licenses
+Description: Lettuce images including romaine varieties
+
+## Bulk Download Script
+
+Save as download-cos-lettuce-images.sh:
+
+```bash
+#!/bin/bash
+cd "$(dirname "$0")"
+
+wget -O 01-infographic-all-stages.jpg "http://botanicvista.com/wp-content/uploads/2024/07/romain-lettuce-infoo_11zon.jpg"
+wget -O 02-germination-stage.jpg "http://botanicvista.com/wp-content/uploads/2024/07/germination-stage_11zon-4-1.jpg"
+wget -O 03-seedling-stage.jpg "http://botanicvista.com/wp-content/uploads/2024/07/seedling-stage_11zon-1-1.jpg"
+wget -O 04-vegetative-stage.jpg "http://botanicvista.com/wp-content/uploads/2024/07/vegetative_11zon.jpg"
+wget -O 05-heading-stage.jpg "http://botanicvista.com/wp-content/uploads/2024/07/Heading-Stage-2_11zon.jpg"
+wget -O 06-harvesting-stage.jpg "http://botanicvista.com/wp-content/uploads/2024/07/harvesting-stage_11zon-2.jpg"
+wget -O 07-feature-image.jpg "https://botanicvista.com/wp-content/uploads/2024/07/feature-img-22_11zon-1200x900.jpg"
+
+echo "All cos/romaine lettuce images downloaded!"
+```
+
+Then run: chmod +x download-cos-lettuce-images.sh && ./download-cos-lettuce-images.sh
+
+## Critical Visual Identifiers for Cos/Romaine Lettuce
+
+- **Growth habit**: Upright, elongated head
+- **Leaves**: Long, crisp, ribbed texture
+- **Color**: Green (classic romaine)
+- **Shape**: Tall cylindrical head
+- **Size**: 20-30cm at maturity
+
+## Missing Stages
+
+❌ Seeds close-up
+❌ Plant at exactly 8cm (nursery exit)
+❌ Hydroponic NFT system
+❌ Weekly height progression (5cm, 8cm, 10cm, 15cm, 20cm)
+❌ Cut-and-come-again harvest method
+
+## Hydroponic Specific Notes
+
+- **Faster growth**: 30-40 days vs 60-85 days in soil
+- **NFT system**: 4-week harvest cycle typical
+- **Seedling stage**: 15 days before transplant
+- **Spacing**: Density affects growth in hydroponic systems
+
+## Image Collection Status
+
+✅ Complete growth progression (all 6 stages)
+✅ Infographic overview
+✅ Germination through harvest
+✅ High-quality images (712x430px)
+❌ Hydroponic system photos
+❌ Exact 8cm measurement
+❌ Week-by-week progression
+
+Last Updated: 2025-11-21

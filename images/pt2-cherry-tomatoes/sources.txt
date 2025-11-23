@@ -1,0 +1,168 @@
+# Cherry Tomatoes - Image Sources
+
+## Growth Stage Images
+
+### 01-overview.jpg
+URL: https://thegardeningfix.com/wp-content/uploads/2023/11/Cherry-Tomato-Growth-Stages.jpg
+Source: The Gardening Fix
+Page: https://thegardeningfix.com/cherry-tomato-growth-stages/
+Description: Cherry Tomato Growth Stages overview illustration
+License: Website content (educational use)
+Stage: Overview/Multiple stages
+Dimensions: 400x267 pixels
+Growing System: General
+Download Command: wget -O 01-overview.jpg "https://thegardeningfix.com/wp-content/uploads/2023/11/Cherry-Tomato-Growth-Stages.jpg"
+
+## Additional Resource Pages with Images
+
+### Pepper Geek Tomato Growth Stages
+URL: https://peppergeek.com/tomato-plant-growing-stages/
+Description: Similar to pepper growth, comprehensive tomato stage documentation
+Note: Pepper Geek has detailed tomato content similar to their pepper guide
+Images: Check page for tomato-specific growth stage photos
+
+### Epic Gardening Tomato Stages
+URL: https://www.epic gardening.com/tomato-growth-stages/
+Description: Detailed guide with visual progression
+Note: Epic Gardening typically has high-quality images
+
+### iStock Tomato Growing (Paid/Free Options)
+URL: https://www.istockphoto.com/photos/tomato-plant-growing
+Description: 21,600+ tomato plant growing stock photos
+License: Mix of free and paid, royalty-free options
+Note: Some images available for free download
+
+## Free Image Source Recommendations
+
+### Unsplash
+URL: https://unsplash.com/s/photos/tomato-plant
+License: Free to use (Unsplash license)
+Search Terms: "cherry tomato plant", "tomato seedling", "tomato flowering", "green tomatoes"
+
+### Pixabay
+URL: https://pixabay.com/images/search/cherry tomato plant/
+License: Free for commercial use, no attribution required
+Description: High-quality free tomato images
+
+### Pexels
+URL: https://pexels.com/search/tomato plant/
+License: Free to use
+Description: Stock photos of tomato plants at various stages
+
+### Wikimedia Commons
+URL: https://commons.wikimedia.org/wiki/Category:Solanum_lycopersicum
+License: Various CC licenses
+Description: Public domain and Creative Commons tomato images
+
+## Critical Growth Stages Needed
+
+### Seeds
+- Search: "tomato seeds close up"
+- Visual: Small, flat, pale seeds
+
+### Germination (5-10 days)
+- Search: "tomato seedling sprouting"
+- Visual: Seed leaves emerging, hooked sprout
+
+### Cotyledons (6-12 days)
+- Search: "tomato cotyledons"
+- Visual: First round seed leaves
+
+### True Leaves (2-3 weeks)
+- Search: "tomato true leaves seedling"
+- Visual: Compound tomato leaves forming
+
+### Transplant Size (10-15cm, 3-4 weeks)
+- Search: "tomato seedling transplant ready"
+- Visual: 4-6" tall, multiple leaf sets
+
+### Flowering (8-10 weeks)
+- Search: "cherry tomato flowers"
+- Visual: Yellow star-shaped flowers in clusters
+
+### Green Fruit (10 weeks)
+- Search: "green cherry tomatoes"
+- Visual: Small green tomatoes on vine
+
+### Ripening Progression
+- Search: "cherry tomatoes ripening stages"
+- Visual: Green → yellow-orange → red progression
+
+### Harvest Ready
+- Search: "ripe cherry tomatoes on vine"
+- Visual: Bright red, glossy, clustered fruits
+
+## Hydroponic-Specific Images
+
+### Search Terms:
+- "hydroponic cherry tomatoes"
+- "NFT tomato system"
+- "hydroponic tomato flowering"
+- "indoor tomato growing"
+
+### Recommended Sources:
+- IGWorks blog (hydroponic tomato guides)
+- Commercial hydroponic farm Instagram accounts
+- YouTube hydroponic channels (screenshot video frames)
+
+## Bulk Download Template
+
+Save as download-tomato-images.sh:
+
+```bash
+#!/bin/bash
+cd "$(dirname "$0")"
+
+wget -O 01-overview.jpg "https://thegardeningfix.com/wp-content/uploads/2023/11/Cherry-Tomato-Growth-Stages.jpg"
+
+# Add more wget commands as you find image URLs
+# wget -O 02-seeds.jpg "URL_HERE"
+# wget -O 03-germination.jpg "URL_HERE"
+# etc.
+
+echo "Cherry tomato images downloaded!"
+```
+
+## Image Collection Priority
+
+**High Priority:**
+1. Seedling at 2-4 true leaves (critical nursery stage)
+2. Plant at 8-10cm (nursery exit threshold)
+3. Flowering stage (pollination timing)
+4. Green fruits forming
+5. Ripe red cherries (harvest indicator)
+
+**Medium Priority:**
+6. Seeds and germination
+7. Early vegetative (30cm, 60cm heights)
+8. Ripening color progression
+9. Indeterminate vine growth
+
+**Low Priority (Nice to Have):**
+10. Cotyledon stage
+11. Pruning/training examples
+12. Disease/problem identification
+13. Hydroponic system setup photos
+
+## Missing Stages - Collection Needed
+
+❌ Seeds close-up
+❌ Germination sprouting
+❌ Seedling with 2-4 true leaves
+❌ Plant at exactly 8cm (nursery threshold)
+❌ Plant at 30cm, 60cm, 90cm (height progression)
+❌ Flower cluster close-up
+❌ Green tomatoes (various sizes)
+❌ Color ripening progression series
+❌ Harvest-ready cluster
+
+## YourEden Photo Recommendations
+
+When photographing cherry tomatoes in your hydroponic system:
+1. Document weekly height with ruler in frame
+2. Photograph first flower appearance
+3. Show transition from nursery to tray system
+4. Capture green to red ripening sequence
+5. Include NFT system context shots
+
+Last Updated: 2025-11-21

@@ -1,0 +1,72 @@
+{
+  "id": "pt5",
+  "name": "Red Frilly Mustard",
+  "timeToGermination": {
+    "min": 3,
+    "typ": 5,
+    "max": 7
+  },
+  "timeToHarvest": {
+    "min": 28,
+    "typ": 31,
+    "max": 35
+  },
+  "needsPollination": false,
+  "requiresPruning": false,
+  "growthByTime": [
+    [5, 0.5],
+    [7, 2],
+    [10, 4],
+    [14, 6],
+    [18, 8],
+    [20, 12],
+    [24, 17],
+    [28, 25],
+    [31, 35],
+    [35, 42]
+  ],
+  "growthStages": {
+    "stageGermination": {
+      "typ": {
+        "days": 5,
+        "height": 0.5
+      }
+    },
+    "stageSeedling": {
+      "typ": {
+        "days": 10,
+        "height": 4
+      }
+    },
+    "stageNurseryExit": {
+      "typ": {
+        "days": 19,
+        "height": 8
+      }
+    },
+    "stageTransplantReady": {
+      "typ": {
+        "days": 17,
+        "height": 10
+      }
+    },
+    "stageBabyLeafHarvest": {
+      "typ": {
+        "days": 20,
+        "height": 12
+      }
+    },
+    "stageEarlyVegetative": {
+      "typ": {
+        "days": 24,
+        "height": 17
+      }
+    },
+    "stageHarvestReady": {
+      "typ": {
+        "days": 31,
+        "height": 35
+      }
+    }
+  }
+}

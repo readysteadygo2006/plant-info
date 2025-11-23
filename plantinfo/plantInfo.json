@@ -1,0 +1,98 @@
+[
+  {
+    "id": "pt0",
+    "name": "Patio Aubergine EDITED",
+    "imageRef": "baubergine",
+    "description": "Small, patio aubergine",
+    "catagory": "Fruit/Veg",
+    "fulltext": "Small, patio aubergine"
+  },
+  {
+    "id": "pt1",
+    "name": "Basil",
+    "imageRef": "basil",
+    "description": "Leafy Green",
+    "catagory": "Herb",
+    "fulltext": "Leafy Green"
+  },
+  {
+    "id": "pt2",
+    "name": "Cherry Tomatoes",
+    "imageRef": "tomato",
+    "description": "Small tomato, sweet",
+    "catagory": "Fruit/Veg",
+    "fulltext": "Small tomato, sweet"
+  },
+  {
+    "id": "pt3",
+    "name": "Yellow Bell Pepper",
+    "imageRef": "ybpepper",
+    "description": "Small pepper, sweet",
+    "catagory": "Fruit/Veg",
+    "fulltext": "Small pepper, sweet"
+  },
+  {
+    "id": "pt4",
+    "name": "Alpine StrawBerry",
+    "imageRef": "astrawberry",
+    "description": "Large favoursome fruit",
+    "catagory": "Fruit/Veg",
+    "fulltext": "Large favoursome fruit"
+  },
+  {
+    "id": "pt5",
+    "name": "Red Frilly Mustard",
+    "imageRef": "rfmustard",
+    "description": "Spicy red",
+    "catagory": "Leafy Green",
+    "fulltext": "Spicy red"
+  },
+  {
+    "id": "pt6",
+    "name": "Cos Lettuce",
+    "imageRef": "clettuce",
+    "description": "Classic lettuce",
+    "catagory": "Leafy Green",
+    "fulltext": "Classic lettuce"
+  },
+  {
+    "id": "pt7",
+    "name": "Arrow Head Lettuce",
+    "imageRef": "ahlettuce",
+    "description": "Bronze headed lettuce",
+    "catagory": "Leafy Green",
+    "fulltext": "Bronze headed lettuce"
+  },
+  {
+    "id": "pt8",
+    "name": "Green Frilly Mustard",
+    "imageRef": "gfmustard",
+    "description": "Spicy green",
+    "catagory": "Leafy Green",
+    "fulltext": "Spicy green"
+  },
+  {
+    "id": "pt10",
+    "name": "Lolla Bionda",
+    "imageRef": "lblettuce",
+    "description": "Curly green lettuce",
+    "catagory": "Leafy Green",
+    "fulltext": "Curly green lettuce"
+  },
+  {
+    "id": "pt9",
+    "name": "Lolla Rossa",
+    "imageRef": "lrlettuce",
+    "description": "Curly red lettuce",
+    "catagory": "Leafy Green",
+    "fulltext": "Curly red lettuce"
+  },
+  {
+    "id": "pt11",
+    "name": "Cos Lettuce 2",
+    "imageRef": "clettuce",
+    "description": "Second variety of classic lettuce",
+    "catagory": "Leafy Green",
+    "fulltext": "Second variety of classic lettuce"
+  }
+]

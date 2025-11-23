@@ -1,0 +1,161 @@
+# Patio Aubergine (Eggplant) - Image Sources
+
+## Growth Stage Images
+
+### 01-header-overview.jpg
+URL: https://geekygreenhouse.com/wp-content/uploads/2024/10/Eggplant-plant-stages.jpg
+Source: Geeky Greenhouse
+Page: https://geekygreenhouse.com/eggplant-plant-stages/
+Description: Overview of eggplant plant stages of growth
+License: Website content (educational use)
+Stage: Overview/Multiple stages
+Growing System: Soil
+Download Command: wget -O 01-header-overview.jpg "https://geekygreenhouse.com/wp-content/uploads/2024/10/Eggplant-plant-stages.jpg"
+
+### 02-seedling-transplanted.jpg
+URL: https://geekygreenhouse.com/wp-content/uploads/2024/10/Eggplant-plant-in-raised-bed-sm.jpg
+Source: Geeky Greenhouse
+Page: https://geekygreenhouse.com/eggplant-plant-stages/
+Description: Young eggplant after transplanting into the garden
+License: Website content (educational use)
+Stage: Seedling/Early transplant
+Days from Seed: ~21-28 days
+Height: ~8-15cm
+Growing System: Soil
+Download Command: wget -O 02-seedling-transplanted.jpg "https://geekygreenhouse.com/wp-content/uploads/2024/10/Eggplant-plant-in-raised-bed-sm.jpg"
+
+### 03-young-vegetative.jpg
+URL: https://geekygreenhouse.com/wp-content/uploads/2024/10/Young-Eggplant-plant-sm.jpg
+Source: Geeky Greenhouse
+Page: https://geekygreenhouse.com/eggplant-plant-stages/
+Description: Eggplant plant near the end of the growth stage
+License: Website content (educational use)
+Stage: Late vegetative
+Days from Seed: ~50-60 days
+Height: ~40-50cm
+Growing System: Soil
+Download Command: wget -O 03-young-vegetative.jpg "https://geekygreenhouse.com/wp-content/uploads/2024/10/Young-Eggplant-plant-sm.jpg"
+
+### 04-flowering.jpg
+URL: https://geekygreenhouse.com/wp-content/uploads/2022/12/Eggplant-flower.jpeg
+Source: Geeky Greenhouse
+Page: https://geekygreenhouse.com/eggplant-plant-stages/
+Description: Light purple eggplant flower (1-2 inches diameter)
+License: Website content (educational use)
+Stage: Flowering
+Days from Seed: 60+ days
+Visual Identifier: Purple star-shaped flower
+Growing System: Soil
+Download Command: wget -O 04-flowering.jpg "https://geekygreenhouse.com/wp-content/uploads/2022/12/Eggplant-flower.jpeg"
+
+### 05-early-fruiting.jpg
+URL: https://geekygreenhouse.com/wp-content/uploads/2022/12/Eggplant-with-early-fruits.jpeg
+Source: Geeky Greenhouse
+Page: https://geekygreenhouse.com/eggplant-plant-stages/
+Description: Young eggplant fruit on the plant
+License: Website content (educational use)
+Stage: Early fruiting
+Days from Seed: ~70-80 days
+Visual Identifier: Small green fruit forming
+Growing System: Soil
+Download Command: wget -O 05-early-fruiting.jpg "https://geekygreenhouse.com/wp-content/uploads/2022/12/Eggplant-with-early-fruits.jpeg"
+
+### 06-fruit-developing.jpg
+URL: https://geekygreenhouse.com/wp-content/uploads/2022/12/Small-early-eggplant-fruit-on-plant.jpeg
+Source: Geeky Greenhouse
+Page: https://geekygreenhouse.com/eggplant-plant-stages/
+Description: Early eggplant fruit forming on plant
+License: Website content (educational use)
+Stage: Fruit development
+Days from Seed: ~80-90 days
+Visual Identifier: Fruit enlarging
+Growing System: Soil
+Download Command: wget -O 06-fruit-developing.jpg "https://geekygreenhouse.com/wp-content/uploads/2022/12/Small-early-eggplant-fruit-on-plant.jpeg"
+
+### 07-harvest-ready.jpg
+URL: https://geekygreenhouse.com/wp-content/uploads/2022/12/Eggplant-growing-on-plant.jpeg
+Source: Geeky Greenhouse
+Page: https://geekygreenhouse.com/eggplant-plant-stages/
+Description: Ripe eggplant growing on plant ready to pick
+License: Website content (educational use)
+Stage: Harvest ready
+Days from Seed: 100-120 days
+Visual Identifier: Glossy purple skin, 10-15cm length
+Growing System: Soil
+Download Command: wget -O 07-harvest-ready.jpg "https://geekygreenhouse.com/wp-content/uploads/2022/12/Eggplant-growing-on-plant.jpeg"
+
+### 08-overripe.jpg
+URL: https://geekygreenhouse.com/wp-content/uploads/2022/12/Overripe-eggplant.jpeg
+Source: Geeky Greenhouse
+Page: https://geekygreenhouse.com/eggplant-plant-stages/
+Description: Overripe eggplants turning brown and pale (for seed saving reference)
+License: Website content (educational use)
+Stage: Overripe
+Visual Identifier: Brown discoloration, dull skin
+Growing System: Soil
+Download Command: wget -O 08-overripe.jpg "https://geekygreenhouse.com/wp-content/uploads/2022/12/Overripe-eggplant.jpeg"
+
+## Additional Free Image Sources
+
+### Freepik
+URL: https://www.freepik.com/free-photos-vectors/eggplant-growth-stages
+License: Free for commercial use with attribution
+Description: Multiple eggplant growth stage illustrations and photos
+Note: Requires Freepik account; check individual image licenses
+
+### Vecteezy
+URL: https://www.vecteezy.com/free-photos/eggplant-plant
+License: Royalty-free with attribution
+Description: 5,449 eggplant plant stock images available
+Note: Check individual image licenses before use
+
+### Dreamstime (Free Images)
+URL: https://www.dreamstime.com/photos-images/eggplant-growing.html
+License: Free images available with 60% off for new users
+Description: Eggplant in various growth stages
+Note: Some images require purchase
+
+## Bulk Download Script
+
+To download all images at once, save this as download-aubergine-images.sh:
+
+```bash
+#!/bin/bash
+cd "$(dirname "$0")"
+
+wget -O 01-header-overview.jpg "https://geekygreenhouse.com/wp-content/uploads/2024/10/Eggplant-plant-stages.jpg"
+wget -O 02-seedling-transplanted.jpg "https://geekygreenhouse.com/wp-content/uploads/2024/10/Eggplant-plant-in-raised-bed-sm.jpg"
+wget -O 03-young-vegetative.jpg "https://geekygreenhouse.com/wp-content/uploads/2024/10/Young-Eggplant-plant-sm.jpg"
+wget -O 04-flowering.jpg "https://geekygreenhouse.com/wp-content/uploads/2022/12/Eggplant-flower.jpeg"
+wget -O 05-early-fruiting.jpg "https://geekygreenhouse.com/wp-content/uploads/2022/12/Eggplant-with-early-fruits.jpeg"
+wget -O 06-fruit-developing.jpg "https://geekygreenhouse.com/wp-content/uploads/2022/12/Small-early-eggplant-fruit-on-plant.jpeg"
+wget -O 07-harvest-ready.jpg "https://geekygreenhouse.com/wp-content/uploads/2022/12/Eggplant-growing-on-plant.jpeg"
+wget -O 08-overripe.jpg "https://geekygreenhouse.com/wp-content/uploads/2022/12/Overripe-eggplant.jpeg"
+
+echo "All eggplant images downloaded!"
+```
+
+Then run: chmod +x download-aubergine-images.sh && ./download-aubergine-images.sh
+
+## Missing Growth Stages Still Needed
+
+- Seeds (close-up)
+- Germination (sprout emerging)
+- Seedling at 2-4 true leaves (~14-21 days)
+- Plant at exactly 8cm (nursery exit threshold)
+- Side-by-side height progression series
+
+Consider photographing these stages from your own YourEden grows.
+
+## Image Collection Status
+
+✅ Flowering stage
+✅ Fruiting stages
+✅ Harvest ready
+✅ Overripe (reference)
+⚠️ Early seedling stages (limited)
+❌ Seeds
+❌ Germination
+❌ Exact 8cm threshold photo
+
+Last Updated: 2025-11-21

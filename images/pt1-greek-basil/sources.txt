@@ -1,0 +1,165 @@
+# Greek Basil - Image Sources
+
+## Growth Stage Images
+
+### 01-sprouts-germination.jpg
+URL: https://thegrow.net/wp-content/uploads/2024/03/basil-sprouts-have-sprouted-in-the-ground-.jpg
+Source: TheGrow.net
+Page: https://thegrow.net/basil-growth-stages/
+Description: Basil sprouts have sprouted in the ground
+License: Website content (educational use)
+Stage: Germination
+Days from Seed: 5-7 days
+Growing System: Soil
+Download Command: wget -O 01-sprouts-germination.jpg "https://thegrow.net/wp-content/uploads/2024/03/basil-sprouts-have-sprouted-in-the-ground-.jpg"
+
+### 02-seedlings-in-pots.jpg
+URL: https://thegrow.net/wp-content/uploads/2024/03/basil-seedlings-growing-in-pots.jpg
+Source: TheGrow.net
+Page: https://thegrow.net/basil-growth-stages/
+Description: Basil seedlings developing in containers
+License: Website content (educational use)
+Stage: Early seedling
+Days from Seed: 10-14 days
+Height: 2-4cm
+Growing System: Container/Hydroponic compatible
+Download Command: wget -O 02-seedlings-in-pots.jpg "https://thegrow.net/wp-content/uploads/2024/03/basil-seedlings-growing-in-pots.jpg"
+
+### 03-seedlings-closeup.jpg
+URL: https://thegrow.net/wp-content/uploads/2024/03/close-up-picture-of-organic-basil-seedlings-selective-focus-.jpg
+Source: TheGrow.net
+Page: https://thegrow.net/basil-growth-stages/
+Description: Close-up view of young organic basil seedlings
+License: Website content (educational use)
+Stage: Seedling with true leaves
+Days from Seed: 14-21 days
+Height: 5-8cm
+Visual Identifier: 2-3 sets of true leaves
+Growing System: Soil
+Download Command: wget -O 03-seedlings-closeup.jpg "https://thegrow.net/wp-content/uploads/2024/03/close-up-picture-of-organic-basil-seedlings-selective-focus-.jpg"
+
+### 04-young-vegetative.jpg
+URL: https://thegrow.net/wp-content/uploads/2024/03/young-basil-grows-in-vegetable-garden-close-up-.jpg
+Source: TheGrow.net
+Page: https://thegrow.net/basil-growth-stages/
+Description: Young basil plant displaying rapid leaf expansion in garden setting
+License: Website content (educational use)
+Stage: Vegetative growth
+Days from Seed: 21-35 days
+Height: 15-20cm
+Visual Identifier: Multiple leaf sets, bushy growth
+Growing System: Soil
+Download Command: wget -O 04-young-vegetative.jpg "https://thegrow.net/wp-content/uploads/2024/03/young-basil-grows-in-vegetable-garden-close-up-.jpg"
+
+### 05-flowering-stage.jpg
+URL: https://thegrow.net/wp-content/uploads/2024/03/sweet-basil-green-plants-with-flowers-growing-texture.jpg
+Source: TheGrow.net
+Page: https://thegrow.net/basil-growth-stages/
+Description: Mature basil plants exhibiting flower development
+License: Website content (educational use)
+Stage: Flowering (to be avoided for culinary basil)
+Days from Seed: 60+ days
+Visual Identifier: White flower spikes
+Note: Pinch flowers off to maintain leaf production
+Growing System: Soil
+Download Command: wget -O 05-flowering-stage.jpg "https://thegrow.net/wp-content/uploads/2024/03/sweet-basil-green-plants-with-flowers-growing-texture.jpg"
+
+### 06-harvesting.jpg
+URL: https://thegrow.net/wp-content/uploads/2024/03/harvesting-basil.jpg
+Source: TheGrow.net
+Page: https://thegrow.net/basil-growth-stages/
+Description: Basil leaves being collected at harvest time
+License: Website content (educational use)
+Stage: Harvest
+Days from Seed: 28-42 days (hydroponic)
+Height: 15-30cm
+Visual Identifier: 6" tall minimum for harvest
+Growing System: Soil
+Download Command: wget -O 06-harvesting.jpg "https://thegrow.net/wp-content/uploads/2024/03/harvesting-basil.jpg"
+
+## Additional Greek Basil Specific Resources
+
+### Greek Basil Information (No direct images)
+URL: https://greg.app/greek-basil-lifecycle/
+Description: Greek basil lifecycle information
+Note: Greek basil is more compact (12-24" vs regular basil 24-36")
+Visual Identifier: Smaller, rounder leaves; bushier habit
+
+### Greek Basil Growing Guide
+URL: https://www.growplants.org/growing/greek-basil
+Description: Care information for Greek basil variety
+Note: Specific to compact Greek variety
+
+## Additional Free Image Sources
+
+### Unsplash Basil Photos
+URL: https://unsplash.com/s/photos/basil-plant
+License: Free to use (Unsplash license)
+Description: High-quality basil plant photos
+Note: May not show specific growth stages
+
+### Wikimedia Commons
+URL: https://commons.wikimedia.org/wiki/Category:Ocimum_basilicum
+License: Various Creative Commons licenses
+Description: Public domain and CC-licensed basil images
+Note: Check individual image licenses
+
+### PIxabay Basil Images
+URL: https://pixabay.com/images/search/basil plant/
+License: Free for commercial use, no attribution required
+Description: Free basil plant images
+
+## Bulk Download Script
+
+Save this as download-basil-images.sh:
+
+```bash
+#!/bin/bash
+cd "$(dirname "$0")"
+
+wget -O 01-sprouts-germination.jpg "https://thegrow.net/wp-content/uploads/2024/03/basil-sprouts-have-sprouted-in-the-ground-.jpg"
+wget -O 02-seedlings-in-pots.jpg "https://thegrow.net/wp-content/uploads/2024/03/basil-seedlings-growing-in-pots.jpg"
+wget -O 03-seedlings-closeup.jpg "https://thegrow.net/wp-content/uploads/2024/03/close-up-picture-of-organic-basil-seedlings-selective-focus-.jpg"
+wget -O 04-young-vegetative.jpg "https://thegrow.net/wp-content/uploads/2024/03/young-basil-grows-in-vegetable-garden-close-up-.jpg"
+wget -O 05-flowering-stage.jpg "https://thegrow.net/wp-content/uploads/2024/03/sweet-basil-green-plants-with-flowers-growing-texture.jpg"
+wget -O 06-harvesting.jpg "https://thegrow.net/wp-content/uploads/2024/03/harvesting-basil.jpg"
+
+echo "All basil images downloaded!"
+```
+
+Then run: chmod +x download-basil-images.sh && ./download-basil-images.sh
+
+## Missing Growth Stages Still Needed
+
+- Greek basil seeds (very small, dark)
+- Greek basil at exactly 8cm (nursery exit)
+- Greek basil compact mature plant (showing size difference from sweet basil)
+- Hydroponic basil in NFT system
+- Greek basil pruning demonstration
+- Side-by-side comparison: Greek vs Sweet basil
+
+## Greek Basil Specific Notes
+
+Greek basil differs from sweet basil in:
+- **Smaller size**: 12-24" mature height vs 24-36" for sweet basil
+- **Leaf shape**: Rounder, smaller leaves
+- **Growth habit**: More compact, bushier
+- **Flavor**: Milder than sweet basil
+
+When photographing Greek basil from your YourEden system, emphasize these differences.
+
+## Image Collection Status
+
+✅ Germination
+✅ Seedlings
+✅ Vegetative growth
+✅ Flowering (reference only)
+✅ Harvesting technique
+⚠️ Images shown are sweet basil (Greek basil is similar but smaller)
+❌ Greek basil specific photos
+❌ Hydroponic system photos
+❌ 8cm threshold photo
+
+Note: Most images show sweet basil. Greek basil looks similar but more compact.
+
+Last Updated: 2025-11-21

@@ -1,0 +1,214 @@
+# Yellow Bell Pepper - Image Sources
+
+## Growth Stage Images
+
+### 01-header-overview.jpg
+URL: https://peppergeek.com/wp-content/uploads/2023/04/bell-pepper-plant-growing-stages.jpg
+Source: Pepper Geek
+Page: https://peppergeek.com/bell-pepper-plant-growing-stages/
+Description: Bell pepper plant growing stages overview
+License: Website content (educational use)
+Stage: Overview
+Growing System: Soil
+Download Command: wget -O 01-header-overview.jpg "https://peppergeek.com/wp-content/uploads/2023/04/bell-pepper-plant-growing-stages.jpg"
+
+### 02-seedlings-in-pot.jpg
+URL: https://peppergeek.com/wp-content/uploads/2023/04/Bell-pepper-seedlings-in-pot.jpeg
+Source: Pepper Geek
+Page: https://peppergeek.com/bell-pepper-plant-growing-stages/
+Description: Young bell pepper seedlings in their earliest growth phase
+License: Website content (educational use)
+Stage: Seedling
+Days from Seed: 14-28 days
+Height: 5-10cm
+Growing System: Container
+Download Command: wget -O 02-seedlings-in-pot.jpg "https://peppergeek.com/wp-content/uploads/2023/04/Bell-pepper-seedlings-in-pot.jpeg"
+
+### 03-young-plant.jpg
+URL: https://peppergeek.com/wp-content/uploads/2023/04/Bell-pepper-growth-stage.jpg
+Source: Pepper Geek
+Page: https://peppergeek.com/bell-pepper-plant-growing-stages/
+Description: Young bell pepper plant focusing on leaf and branch development
+License: Website content (educational use)
+Stage: Early vegetative
+Days from Seed: 28-42 days
+Height: 15-30cm
+Visual Identifier: Multiple branches forming
+Growing System: Soil
+Download Command: wget -O 03-young-plant.jpg "https://peppergeek.com/wp-content/uploads/2023/04/Bell-pepper-growth-stage.jpg"
+
+### 04-garden-maturing.jpg
+URL: https://peppergeek.com/wp-content/uploads/2023/04/Pepper-garden-in-July.jpg
+Source: Pepper Geek
+Page: https://peppergeek.com/bell-pepper-plant-growing-stages/
+Description: Pepper plants maturing in the garden after transplanting
+License: Website content (educational use)
+Stage: Mature vegetative
+Days from Seed: 50-70 days
+Height: 45-60cm
+Growing System: Soil
+Download Command: wget -O 04-garden-maturing.jpg "https://peppergeek.com/wp-content/uploads/2023/04/Pepper-garden-in-July.jpg"
+
+### 05-early-fruits-removal.jpg
+URL: https://peppergeek.com/wp-content/uploads/2020/05/flowers2.jpg
+Source: Pepper Geek
+Page: https://peppergeek.com/bell-pepper-plant-growing-stages/
+Description: Early fruits on small, immature plants should be removed
+License: Website content (educational use)
+Stage: Early flowering (management tip)
+Note: Remove early fruits to strengthen plant
+Growing System: Soil
+Download Command: wget -O 05-early-fruits-removal.jpg "https://peppergeek.com/wp-content/uploads/2020/05/flowers2.jpg"
+
+### 06-flowers-opening.jpg
+URL: https://peppergeek.com/wp-content/uploads/2021/06/Scotch-bonnet-flowers-2.jpg
+Source: Pepper Geek
+Page: https://peppergeek.com/bell-pepper-plant-growing-stages/
+Description: Pepper flowers opening up (Scotch bonnet shown, but similar to bell pepper)
+License: Website content (educational use)
+Stage: Flowering
+Days from Seed: 56-70 days
+Visual Identifier: White star-shaped flowers
+Note: Scotch bonnet flowers look similar to bell pepper flowers
+Growing System: Soil
+Download Command: wget -O 06-flowers-opening.jpg "https://peppergeek.com/wp-content/uploads/2021/06/Scotch-bonnet-flowers-2.jpg"
+
+### 07-green-peppers-forming.jpg
+URL: https://peppergeek.com/wp-content/uploads/2019/09/090107.jpg
+Source: Pepper Geek
+Page: https://peppergeek.com/bell-pepper-plant-growing-stages/
+Description: Green bell peppers forming on plant
+License: Website content (educational use)
+Stage: Early fruiting
+Days from Seed: 70-90 days
+Visual Identifier: Small green peppers
+Growing System: Soil
+Download Command: wget -O 07-green-peppers-forming.jpg "https://peppergeek.com/wp-content/uploads/2019/09/090107.jpg"
+
+### 08-mature-green-peppers.jpg
+URL: https://peppergeek.com/wp-content/uploads/2022/10/Two-green-bell-peppers-held-in-hand.jpeg
+Source: Pepper Geek
+Page: https://peppergeek.com/bell-pepper-plant-growing-stages/
+Description: Green bell peppers at full size
+License: Website content (educational use)
+Stage: Mature green (can harvest or wait for color)
+Days from Seed: 90-110 days
+Visual Identifier: Full-size, blocky shape
+Growing System: Soil
+Download Command: wget -O 08-mature-green-peppers.jpg "https://peppergeek.com/wp-content/uploads/2022/10/Two-green-bell-peppers-held-in-hand.jpeg"
+
+### 09-color-progression.jpg
+URL: https://peppergeek.com/wp-content/uploads/2023/01/Green-and-red-bell-peppers.jpeg
+Source: Pepper Geek
+Page: https://peppergeek.com/bell-pepper-plant-growing-stages/
+Description: Bell peppers in different stages of ripeness (green and red shown)
+License: Website content (educational use)
+Stage: Ripening progression
+Visual Identifier: Color transition
+Note: Yellow bell peppers go green → light green → yellow
+Growing System: Soil
+Download Command: wget -O 09-color-progression.jpg "https://peppergeek.com/wp-content/uploads/2023/01/Green-and-red-bell-peppers.jpeg"
+
+### 10-ripe-on-plant.jpg
+URL: https://peppergeek.com/wp-content/uploads/2023/01/Red-bell-pepper-on-plant.jpeg
+Source: Pepper Geek
+Page: https://peppergeek.com/bell-pepper-plant-growing-stages/
+Description: Ripe bell pepper on plant (red shown, yellow similar)
+License: Website content (educational use)
+Stage: Fully ripe
+Days from Seed: 110-120+ days
+Visual Identifier: Full color development
+Note: Yellow bell peppers look similar but yellow instead of red
+Growing System: Soil
+Download Command: wget -O 10-ripe-on-plant.jpg "https://peppergeek.com/wp-content/uploads/2023/01/Red-bell-pepper-on-plant.jpeg"
+
+## Additional Free Resources for Yellow Bell Peppers
+
+### Yellow Pepper Specific Searches
+
+**Unsplash:**
+- https://unsplash.com/s/photos/yellow-bell-pepper
+- Search: "yellow pepper plant", "yellow bell pepper growing"
+
+**Pixabay:**
+- https://pixabay.com/images/search/yellow pepper plant/
+- Free for commercial use
+
+**Pexels:**
+- https://pexels.com/search/yellow bell pepper/
+- Focus on "yellow pepper growing" searches
+
+### iStock (Mix of free/paid)
+URL: https://www.istockphoto.com/photos/pepper-growing-stage
+Description: 188,100+ pepper growing stage photos
+Note: Filter for yellow bell pepper varieties
+
+## Yellow Bell Pepper Color Progression
+
+**Specific to Yellow Variety:**
+1. Small green pepper (initial fruit set)
+2. Dark green pepper (enlarging)
+3. Light green pepper (beginning to ripen)
+4. Pale yellow pepper (early color change)
+5. Golden yellow pepper (fully ripe)
+
+Search specifically for "yellow bell pepper ripening stages" to find variety-specific images.
+
+## Bulk Download Script
+
+Save as download-pepper-images.sh:
+
+```bash
+#!/bin/bash
+cd "$(dirname "$0")"
+
+wget -O 01-header-overview.jpg "https://peppergeek.com/wp-content/uploads/2023/04/bell-pepper-plant-growing-stages.jpg"
+wget -O 02-seedlings-in-pot.jpg "https://peppergeek.com/wp-content/uploads/2023/04/Bell-pepper-seedlings-in-pot.jpeg"
+wget -O 03-young-plant.jpg "https://peppergeek.com/wp-content/uploads/2023/04/Bell-pepper-growth-stage.jpg"
+wget -O 04-garden-maturing.jpg "https://peppergeek.com/wp-content/uploads/2023/04/Pepper-garden-in-July.jpg"
+wget -O 05-early-fruits-removal.jpg "https://peppergeek.com/wp-content/uploads/2020/05/flowers2.jpg"
+wget -O 06-flowers-opening.jpg "https://peppergeek.com/wp-content/uploads/2021/06/Scotch-bonnet-flowers-2.jpg"
+wget -O 07-green-peppers-forming.jpg "https://peppergeek.com/wp-content/uploads/2019/09/090107.jpg"
+wget -O 08-mature-green-peppers.jpg "https://peppergeek.com/wp-content/uploads/2022/10/Two-green-bell-peppers-held-in-hand.jpeg"
+wget -O 09-color-progression.jpg "https://peppergeek.com/wp-content/uploads/2023/01/Green-and-red-bell-peppers.jpeg"
+wget -O 10-ripe-on-plant.jpg "https://peppergeek.com/wp-content/uploads/2023/01/Red-bell-pepper-on-plant.jpeg"
+
+echo "All bell pepper images downloaded!"
+echo "Note: Images show red peppers; yellow peppers look similar but ripen to yellow"
+```
+
+Then run: chmod +x download-pepper-images.sh && ./download-pepper-images.sh
+
+## Missing Yellow-Specific Images
+
+❌ Yellow bell pepper seeds (similar to red)
+❌ Germination (7-14 days)
+❌ Seedling at exactly 8cm height
+❌ Yellow bell pepper specific ripening (green to yellow transition)
+❌ Fully yellow ripe pepper on plant
+❌ Hydroponic bell pepper system
+
+Note: Most images found are for red bell peppers. Yellow bell peppers look identical except for final color. The growth stages, plant structure, and flowers are the same.
+
+## Critical Notes for Yellow Variety
+
+- **Growth identical to red bell peppers**
+- **Same flowering (white flowers)**
+- **Same green fruit stage**
+- **Different final color: yellow instead of red**
+- **All structural photos apply to yellow variety**
+
+## Image Collection Status
+
+✅ Complete growth progression (using red pepper images)
+✅ Seedlings
+✅ Vegetative stages
+✅ Flowering
+✅ Fruiting
+✅ Green mature stage
+⚠️ Color progression (red shown, yellow similar)
+❌ Yellow-specific ripe pepper photos
+❌ Hydroponic system
+❌ Exact 8cm threshold
+
+Last Updated: 2025-11-21

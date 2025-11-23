@@ -1,0 +1,89 @@
+{
+  "id": "pt0",
+  "name": "Patio Aubergine",
+  "timeToGermination": {
+    "min": 7,
+    "typ": 10,
+    "max": 14
+  },
+  "timeToHarvest": {
+    "min": 100,
+    "typ": 110,
+    "max": 120
+  },
+  "needsPollination": true,
+  "requiresPruning": false,
+  "growthByTime": [
+    [7, 0.5],
+    [10, 1],
+    [14, 2],
+    [21, 4],
+    [28, 8],
+    [35, 10],
+    [42, 15],
+    [50, 25],
+    [60, 40],
+    [70, 50],
+    [80, 55],
+    [90, 60],
+    [100, 65],
+    [110, 70],
+    [120, 75]
+  ],
+  "growthStages": {
+    "stageGermination": {
+      "typ": {
+        "days": 10,
+        "height": 1
+      }
+    },
+    "stageFirstTrueLeaves": {
+      "typ": {
+        "days": 9,
+        "height": 2.5
+      }
+    },
+    "stageSeedling": {
+      "typ": {
+        "days": 21,
+        "height": 4
+      }
+    },
+    "stageNurseryExit": {
+      "typ": {
+        "days": 38,
+        "height": 8
+      }
+    },
+    "stageTransplantReady": {
+      "typ": {
+        "days": 24,
+        "height": 10
+      }
+    },
+    "stageEarlyVegetative": {
+      "typ": {
+        "days": 45,
+        "height": 25
+      }
+    },
+    "stageMatureVegetative": {
+      "typ": {
+        "days": 60,
+        "height": 50
+      }
+    },
+    "stageFlowering": {
+      "typ": {
+        "days": 70,
+        "height": 55
+      }
+    },
+    "stageHarvestReady": {
+      "typ": {
+        "days": 110,
+        "height": 70
+      }
+    }
+  }
+}

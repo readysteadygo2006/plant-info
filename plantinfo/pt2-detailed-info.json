@@ -1,0 +1,87 @@
+{
+  "id": "pt2",
+  "name": "Cherry Tomatoes",
+  "timeToGermination": {
+    "min": 5,
+    "typ": 7,
+    "max": 10
+  },
+  "timeToHarvest": {
+    "min": 60,
+    "typ": 72,
+    "max": 84
+  },
+  "needsPollination": false,
+  "requiresPruning": false,
+  "growthByTime": [
+    [7, 0.5],
+    [10, 1],
+    [14, 3],
+    [21, 6],
+    [28, 10],
+    [32, 20],
+    [38, 35],
+    [45, 50],
+    [52, 70],
+    [60, 90],
+    [68, 100],
+    [72, 105],
+    [84, 120]
+  ],
+  "growthStages": {
+    "stageGermination": {
+      "typ": {
+        "days": 7,
+        "height": 0.5
+      }
+    },
+    "stageCotyledons": {
+      "typ": {
+        "days": 13,
+        "height": 2.5
+      }
+    },
+    "stageTrueLeaves": {
+      "typ": {
+        "days": 21,
+        "height": 6
+      }
+    },
+    "stageNurseryExit": {
+      "typ": {
+        "days": 31,
+        "height": 8
+      }
+    },
+    "stageTransplantReady": {
+      "typ": {
+        "days": 24,
+        "height": 12
+      }
+    },
+    "stageEarlyVegetative": {
+      "typ": {
+        "days": 35,
+        "height": 45
+      }
+    },
+    "stagePreFlowering": {
+      "typ": {
+        "days": 49,
+        "height": 75
+      }
+    },
+    "stageFlowering": {
+      "typ": {
+        "days": 63,
+        "height": 95
+      }
+    },
+    "stageHarvestReady": {
+      "typ": {
+        "days": 72,
+        "height": 105
+      }
+    }
+  }
+}

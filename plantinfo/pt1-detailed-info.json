@@ -1,0 +1,79 @@
+{
+  "id": "pt1",
+  "name": "Greek Basil",
+  "timeToGermination": {
+    "min": 3,
+    "typ": 6,
+    "max": 10
+  },
+  "timeToHarvest": {
+    "min": 28,
+    "typ": 35,
+    "max": 42
+  },
+  "needsPollination": false,
+  "requiresPruning": false,
+  "growthByTime": [
+    [6, 0.5],
+    [10, 2],
+    [14, 4],
+    [21, 8],
+    [24, 12],
+    [28, 15],
+    [35, 20],
+    [42, 25],
+    [50, 30],
+    [60, 40],
+    [70, 50]
+  ],
+  "growthStages": {
+    "stageGermination": {
+      "typ": {
+        "days": 6,
+        "height": 0.5
+      }
+    },
+    "stageFirstTrueLeaves": {
+      "typ": {
+        "days": 12,
+        "height": 2.5
+      }
+    },
+    "stageSeedling": {
+      "typ": {
+        "days": 14,
+        "height": 4
+      }
+    },
+    "stageNurseryExit": {
+      "typ": {
+        "days": 24,
+        "height": 8
+      }
+    },
+    "stageTransplantReady": {
+      "typ": {
+        "days": 17,
+        "height": 6
+      }
+    },
+    "stageFirstPruning": {
+      "typ": {
+        "days": 24,
+        "height": 15
+      }
+    },
+    "stageFirstHarvest": {
+      "typ": {
+        "days": 35,
+        "height": 17
+      }
+    },
+    "stageMature": {
+      "typ": {
+        "days": 65,
+        "height": 45
+      }
+    }
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "id": "pt3",
+  "name": "Yellow Bell Pepper",
+  "timeToGermination": {
+    "min": 7,
+    "typ": 10,
+    "max": 21
+  },
+  "timeToHarvest": {
+    "min": 60,
+    "typ": 75,
+    "max": 90
+  },
+  "needsPollination": false,
+  "requiresPruning": false,
+  "growthByTime": [
+    [10, 0.5],
+    [14, 2],
+    [21, 4],
+    [28, 7],
+    [35, 10],
+    [42, 20],
+    [50, 30],
+    [60, 45],
+    [70, 60],
+    [80, 80],
+    [90, 100]
+  ],
+  "growthStages": {
+    "stageGermination": {
+      "typ": {
+        "days": 10,
+        "height": 0.5
+      }
+    },
+    "stageSeedling": {
+      "typ": {
+        "days": 21,
+        "height": 7
+      }
+    },
+    "stageNurseryExit": {
+      "typ": {
+        "days": 38,
+        "height": 8
+      }
+    },
+    "stageTransplantReady": {
+      "typ": {
+        "days": 35,
+        "height": 20
+      }
+    },
+    "stageVegetativeGrowth": {
+      "typ": {
+        "days": 56,
+        "height": 45
+      }
+    },
+    "stagePreFlowering": {
+      "typ": {
+        "days": 63,
+        "height": 52
+      }
+    },
+    "stageFlowering": {
+      "typ": {
+        "days": 80,
+        "height": 75
+      }
+    },
+    "stageHarvestReady": {
+      "typ": {
+        "days": 75,
+        "height": 80
+      }
+    }
+  }
+}

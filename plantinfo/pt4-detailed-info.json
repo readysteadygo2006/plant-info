@@ -1,0 +1,83 @@
+{
+  "id": "pt4",
+  "name": "Alpine Strawberry",
+  "timeToGermination": {
+    "min": 14,
+    "typ": 28,
+    "max": 42
+  },
+  "timeToHarvest": {
+    "min": 60,
+    "typ": 75,
+    "max": 90
+  },
+  "needsPollination": true,
+  "requiresPruning": false,
+  "growthByTime": [
+    [28, 1],
+    [45, 3],
+    [60, 5],
+    [75, 8],
+    [90, 10],
+    [105, 15],
+    [120, 18],
+    [135, 22],
+    [150, 25]
+  ],
+  "growthStages": {
+    "stageGermination": {
+      "typ": {
+        "days": 28,
+        "height": 1
+      }
+    },
+    "stageSeedling": {
+      "typ": {
+        "days": 60,
+        "height": 4
+      }
+    },
+    "stageNurseryExit": {
+      "typ": {
+        "days": 105,
+        "height": 8
+      }
+    },
+    "stageTransplantReady": {
+      "typ": {
+        "days": 75,
+        "height": 6
+      }
+    },
+    "stageEarlyEstablishment": {
+      "typ": {
+        "days": 105,
+        "height": 10
+      }
+    },
+    "stageVegetativeGrowth": {
+      "typ": {
+        "days": 120,
+        "height": 15
+      }
+    },
+    "stagePreFlowering": {
+      "typ": {
+        "days": 135,
+        "height": 17
+      }
+    },
+    "stageFlowering": {
+      "typ": {
+        "days": 150,
+        "height": 20
+      }
+    },
+    "stageHarvestReady": {
+      "typ": {
+        "days": 150,
+        "height": 22
+      }
+    }
+  }
+}

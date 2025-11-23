@@ -1,0 +1,166 @@
+# Alpine Strawberry (Fragaria vesca) - Image Sources
+
+## Growth Stage Images
+
+### 01-multiple-ripe-fruits.jpg
+URL: https://www.epicgardening.com/wp-content/uploads/2021/03/A-shot-of-several-red-colored-fruits-called-the-alpine-strawberries.jpg
+Source: Epic Gardening
+Page: https://www.epicgardening.com/alpine-strawberries/
+Description: Multiple ripe red alpine strawberry fruits displayed together
+License: Website content (educational use)
+Stage: Harvest ready - mature fruits
+Visual Identifier: Small red berries, fingernail-sized
+Growing System: Soil
+Download Command: wget -O 01-multiple-ripe-fruits.jpg "https://www.epicgardening.com/wp-content/uploads/2021/03/A-shot-of-several-red-colored-fruits-called-the-alpine-strawberries.jpg"
+
+### 02-fruit-flower-leaves.jpg
+URL: https://www.epicgardening.com/wp-content/uploads/2021/03/A-close-up-shot-of-a-red-colored-fruit-alongside-its-leaves-and-white-flower-in-a-well-lit-area-outdoors.jpg
+Source: Epic Gardening
+Page: https://www.epicgardening.com/alpine-strawberries/
+Description: Individual red fruit with leaves and white blossom in outdoor lighting
+License: Website content (educational use)
+Stage: Multiple stages shown - flowering and fruiting simultaneously
+Days from Transplant: 60+ days
+Visual Identifier: Trifoliate leaves, white flower with yellow center, small red berry
+Growing System: Soil
+Download Command: wget -O 02-fruit-flower-leaves.jpg "https://www.epicgardening.com/wp-content/uploads/2021/03/A-close-up-shot-of-a-red-colored-fruit-alongside-its-leaves-and-white-flower-in-a-well-lit-area-outdoors.jpg"
+
+### 03-developing-fruits.jpg
+URL: https://www.epicgardening.com/wp-content/uploads/2021/03/A-shot-of-several-developing-small-red-fruits-and-its-leaves-outdoors.jpg
+Source: Epic Gardening
+Page: https://www.epicgardening.com/alpine-strawberries/
+Description: Young fruits at various stages of development with foliage
+License: Website content (educational use)
+Stage: Fruit development
+Days from Flowering: 2-4 weeks
+Visual Identifier: Green and red berries, small size
+Growing System: Soil
+Download Command: wget -O 03-developing-fruits.jpg "https://www.epicgardening.com/wp-content/uploads/2021/03/A-shot-of-several-developing-small-red-fruits-and-its-leaves-outdoors.jpg"
+
+### 04-immature-berries-closeup.jpg
+URL: https://www.epicgardening.com/wp-content/uploads/2021/03/A-close-up-shot-of-developing-small-fruits-of-a-plant-in-a-well-lit-area-outdoors.jpg
+Source: Epic Gardening
+Page: https://www.epicgardening.com/alpine-strawberries/
+Description: Close-up of immature berries on the plant
+License: Website content (educational use)
+Stage: Green fruit stage
+Visual Identifier: Small green berries
+Growing System: Soil
+Download Command: wget -O 04-immature-berries-closeup.jpg "https://www.epicgardening.com/wp-content/uploads/2021/03/A-close-up-shot-of-developing-small-fruits-of-a-plant-in-a-well-lit-area-outdoors.jpg"
+
+### 05-seedling-in-container.jpg
+URL: https://www.epicgardening.com/wp-content/uploads/2021/03/A-shot-of-a-container-with-a-developing-perennial-in-a-well-lit-area-outdoors.jpg
+Source: Epic Gardening
+Page: https://www.epicgardening.com/alpine-strawberries/
+Description: Young alpine strawberry seedling in a container
+License: Website content (educational use)
+Stage: Seedling/young plant
+Age: 1-2 months from seed
+Height: 5-10cm
+Visual Identifier: Trifoliate leaves, compact growth
+Growing System: Container
+Download Command: wget -O 05-seedling-in-container.jpg "https://www.epicgardening.com/wp-content/uploads/2021/03/A-shot-of-a-container-with-a-developing-perennial-in-a-well-lit-area-outdoors.jpg"
+
+### 06-fruits-in-sunlight.jpg
+URL: https://www.epicgardening.com/wp-content/uploads/2021/03/A-shot-of-developing-fruits-of-a-plant-basking-in-bright-sunlight-outdoors.jpg
+Source: Epic Gardening
+Page: https://www.epicgardening.com/alpine-strawberries/
+Description: Maturing berries receiving full sun exposure
+License: Website content (educational use)
+Stage: Ripening
+Visual Identifier: Berries changing color
+Growing System: Soil
+Download Command: wget -O 06-fruits-in-sunlight.jpg "https://www.epicgardening.com/wp-content/uploads/2021/03/A-shot-of-developing-fruits-of-a-plant-basking-in-bright-sunlight-outdoors.jpg"
+
+## Additional Resources
+
+### Savvy Gardening Alpine Strawberry Guide
+URL: https://savvygardening.com/alpine-strawberries/
+Description: Comprehensive guide with growing information
+Note: Check page for additional images
+
+### Gardening Know How - Alpine Strawberries
+URL: https://www.gardeningknowhow.com/edible/fruits/strawberry/growing-alpine-strawberries.htm
+Description: Care and growing guide
+Note: May contain additional growth stage images
+
+### Dave's Garden Photo Database
+URL: https://davesgarden.com/guides/pf/go/179951 (Fragaria vesca 'Ivory')
+URL: https://davesgarden.com/guides/pf/go/179962 (Fragaria vesca 'New Giant')
+Description: User-submitted photos of various F. vesca cultivars
+License: Various (check individual photos)
+
+## Free Image Sources
+
+### Wikimedia Commons
+URL: https://commons.wikimedia.org/wiki/Category:Fragaria_vesca
+License: Public domain and various CC licenses
+Description: Alpine/wild strawberry images
+
+### Pixabay
+Search: "alpine strawberry", "wild strawberry", "fragaria vesca"
+License: Free for commercial use
+
+### Unsplash
+Search: "alpine strawberry", "wild strawberry"
+License: Free to use (Unsplash license)
+
+## Bulk Download Script
+
+Save as download-strawberry-images.sh:
+
+```bash
+#!/bin/bash
+cd "$(dirname "$0")"
+
+wget -O 01-multiple-ripe-fruits.jpg "https://www.epicgardening.com/wp-content/uploads/2021/03/A-shot-of-several-red-colored-fruits-called-the-alpine-strawberries.jpg"
+wget -O 02-fruit-flower-leaves.jpg "https://www.epicgardening.com/wp-content/uploads/2021/03/A-close-up-shot-of-a-red-colored-fruit-alongside-its-leaves-and-white-flower-in-a-well-lit-area-outdoors.jpg"
+wget -O 03-developing-fruits.jpg "https://www.epicgardening.com/wp-content/uploads/2021/03/A-shot-of-several-developing-small-red-fruits-and-its-leaves-outdoors.jpg"
+wget -O 04-immature-berries-closeup.jpg "https://www.epicgardening.com/wp-content/uploads/2021/03/A-close-up-shot-of-developing-small-fruits-of-a-plant-in-a-well-lit-area-outdoors.jpg"
+wget -O 05-seedling-in-container.jpg "https://www.epicgardening.com/wp-content/uploads/2021/03/A-shot-of-a-container-with-a-developing-perennial-in-a-well-lit-area-outdoors.jpg"
+wget -O 06-fruits-in-sunlight.jpg "https://www.epicgardening.com/wp-content/uploads/2021/03/A-shot-of-developing-fruits-of-a-plant-basking-in-bright-sunlight-outdoors.jpg"
+
+echo "All alpine strawberry images downloaded!"
+```
+
+Then run: chmod +x download-strawberry-images.sh && ./download-strawberry-images.sh
+
+## Critical Visual Identifiers for Alpine Strawberry
+
+- **Size**: Very small plants (6-12 inches / 15-30cm tall)
+- **Leaves**: Trifoliate (3 leaflets), serrated edges
+- **Flowers**: White with 5 petals, yellow center
+- **Fruits**: Tiny (1/2 inch / 1.3cm diameter), elongated shape
+- **Growth habit**: Low, spreading, compact
+
+## Missing Growth Stages
+
+❌ Seeds (very small, on fruit surface)
+❌ Germination (slow, 2-4 weeks)
+❌ Early seedling (first true leaves)
+❌ Runner development
+❌ Hydroponic NFT system setup
+❌ Plant at exactly 8cm (though they stay small)
+❌ Mature plant showing full size (6-12" height)
+
+## Special Notes for Hydroponic Growing
+
+- **Best for NFT systems** (lighter berries)
+- **Day-neutral varieties** for year-round production
+- **Pollination**: Needs bees or hand pollination indoors
+- **20 pollinator visits per berry** for full development
+- **Indoor pollination**: Use small paintbrush on flowers
+
+## Image Collection Status
+
+✅ Flowering stage
+✅ Fruit development (green to red)
+✅ Ripe harvest-ready fruits
+✅ Young seedling in container
+✅ Mature plant with leaves
+❌ Seeds close-up
+❌ Germination
+❌ Hydroponic system photos
+❌ Size comparison (small fruit vs regular strawberry)
+
+Last Updated: 2025-11-21

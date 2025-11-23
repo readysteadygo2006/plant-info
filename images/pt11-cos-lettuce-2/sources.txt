@@ -1,0 +1,26 @@
+# Cos Lettuce 2 - Image Sources
+
+## Note
+This is a second variety of Cos/Romaine lettuce. Growth characteristics are nearly identical to pt6-cos-lettuce.
+
+## Image References
+Use the same images from pt6-cos-lettuce:
+- All growth stages apply
+- Same visual characteristics
+- Same timeline
+
+See: /plant-info/images/pt6-cos-lettuce/sources.txt
+
+## Variety Differences (if any)
+According to database:
+- timeToHarvest: 50 days (vs 45 days for pt6)
+- timeToGermination: 6 days (vs 5 days for pt6)
+- Description: "Second variety of classic lettuce"
+
+Differences are minimal - likely just a different cultivar of romaine.
+
+## Image Collection Status
+✅ Use pt6-cos-lettuce images
+📝 If you want variety-specific photos, photograph your YourEden Cos Lettuce 2 and note any visible differences
+
+Last Updated: 2025-11-21

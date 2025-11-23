@@ -11,7 +11,7 @@
     "typ": 31,
     "max": 35
   },
-  "needsPollination": false,
+  "pollinationType": "no pollination",
   "requiresPruning": false,
   "growthByTime": [
     [5, 0.5],

@@ -11,7 +11,17 @@
     "typ": 72,
     "max": 84
   },
-  "needsPollination": false,
+  "pollinationType": "self pollination",
+  "daysToFirstFlowering": {
+    "min": 56,
+    "typ": 63,
+    "max": 70
+  },
+  "daysToBothFlowersPresent": {
+    "min": 56,
+    "typ": 63,
+    "max": 70
+  },
   "requiresPruning": false,
   "growthByTime": [
     [7, 0.5],
